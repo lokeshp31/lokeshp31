@@ -2,7 +2,7 @@
 
 🎓 **Master of Science in Computer Science (University of Bridgeport, 2024)**  
 ☁ **Aspiring IAM Analyst | Cloud & Security Enthusiast**  
-🌍 **Open to Relocation** (USA | Germany)  
+🌍 **Open to Relocation** (USA | EU)  
 🔗 [Portfolio](https://lokeshp31.github.io) | [LinkedIn](https://linkedin.com/in/lokeshpotluri) | [Email](mailto:lokeshpotluri314@gmail.com)
 
 
